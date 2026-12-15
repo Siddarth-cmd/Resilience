@@ -1,0 +1,8 @@
+**
+!app/
+!app/*.py
+!requirements-runtime.lock
+
+!history/
+!history/server.py
+!history/client.py

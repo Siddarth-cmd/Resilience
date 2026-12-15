@@ -1,0 +1,82 @@
+{
+  "id": null,
+  "uid": "resilience-ops",
+  "title": "RESILIENCE — Continuous Operations",
+  "tags": ["resilience", "nomad", "podman"],
+  "timezone": "browser",
+  "schemaVersion": 39,
+  "version": 1,
+  "refresh": "10s",
+  "panels": [
+    {
+      "id": 1,
+      "type": "stat",
+      "title": "CD Backend Replicas Running",
+      "gridPos": { "x": 0, "y": 0, "w": 6, "h": 4 },
+      "targets": [{ "expr": "resilience_cd_backend_replicas_running", "refId": "A" }]
+    },
+    {
+      "id": 2,
+      "type": "stat",
+      "title": "CD History Service Healthy",
+      "gridPos": { "x": 6, "y": 0, "w": 6, "h": 4 },
+      "targets": [{ "expr": "resilience_cd_history_healthy", "refId": "A" }]
+    },
+    {
+      "id": 3,
+      "type": "stat",
+      "title": "Prometheus Targets Up",
+      "gridPos": { "x": 12, "y": 0, "w": 6, "h": 4 },
+      "targets": [{ "expr": "count(up{job=\"resilience-cd-backend\"} == 1)", "refId": "A" }]
+    },
+    {
+      "id": 4,
+      "type": "stat",
+      "title": "Active Alerts",
+      "gridPos": { "x": 18, "y": 0, "w": 6, "h": 4 },
+      "targets": [{ "expr": "count(ALERTS{alertstate=\"firing\"}) or vector(0)", "refId": "A" }]
+    },
+    {
+      "id": 5,
+      "type": "timeseries",
+      "title": "HTTP Request Throughput (req/s)",
+      "gridPos": { "x": 0, "y": 4, "w": 12, "h": 8 },
+      "targets": [{ "expr": "sum by (allocation) (rate(resilience_http_requests_total[1m]))", "legendFormat": "{{allocation}}", "refId": "A" }]
+    },
+    {
+      "id": 6,
+      "type": "timeseries",
+      "title": "HTTP Request p95 Latency (s)",
+      "gridPos": { "x": 12, "y": 4, "w": 12, "h": 8 },
+      "targets": [{ "expr": "histogram_quantile(0.95, sum by (le) (rate(resilience_http_duration_seconds_bucket[2m])))", "legendFormat": "p95", "refId": "A" }]
+    },
+    {
+      "id": 7,
+      "type": "timeseries",
+      "title": "Container CPU Utilization (%)",
+      "gridPos": { "x": 0, "y": 12, "w": 12, "h": 8 },
+      "targets": [{ "expr": "resilience_cd_container_cpu_percent", "legendFormat": "{{job_id}} / {{container}}", "refId": "A" }]
+    },
+    {
+      "id": 8,
+      "type": "timeseries",
+      "title": "Container Memory Usage (Bytes)",
+      "gridPos": { "x": 12, "y": 12, "w": 12, "h": 8 },
+      "targets": [{ "expr": "resilience_cd_container_memory_bytes", "legendFormat": "{{job_id}} / {{container}}", "refId": "A" }]
+    },
+    {
+      "id": 9,
+      "type": "timeseries",
+      "title": "HTTP 5xx Error Rate (req/s)",
+      "gridPos": { "x": 0, "y": 20, "w": 12, "h": 6 },
+      "targets": [{ "expr": "sum(rate(resilience_http_requests_total{status_class=\"5xx\"}[2m])) or vector(0)", "legendFormat": "5xx", "refId": "A" }]
+    },
+    {
+      "id": 10,
+      "type": "timeseries",
+      "title": "Nomad Task Restarts",
+      "gridPos": { "x": 12, "y": 20, "w": 12, "h": 6 },
+      "targets": [{ "expr": "resilience_cd_task_restarts_total", "legendFormat": "{{job_id}} / {{alloc_id}}", "refId": "A" }]
+    }
+  ]
+}

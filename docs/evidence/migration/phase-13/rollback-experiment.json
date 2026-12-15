@@ -1,0 +1,74 @@
+{
+  "environment": "Phase 9/10 CD stack (http://127.0.0.1:8086)",
+  "failed_candidate_build": 1035,
+  "failed_candidate_revision": "ef1c476ad599a0e665b30db79adcf5673ef9eb72",
+  "failed_deployment": {
+    "buildnumber": 1035,
+    "revision": "ef1c476ad599a0e665b30db79adcf5673ef9eb72",
+    "backend_digest": "sha256:9ef7d7d51523d4aa758ca3ecbc141265615ccf5f72ed0e24b7163b8d7eced1cc",
+    "frontend_digest": "sha256:26cd6b8c53e35cd845246826213ddd9ed388ba953f704ea7dfaf6fada4ac83f1",
+    "history_digest": "sha256:9ef7d7d51523d4aa758ca3ecbc141265615ccf5f72ed0e24b7163b8d7eced1cc",
+    "failed_at": "2026-12-06T16:49:44.281732Z",
+    "reason": "Health/readiness verification failed after submission"
+  },
+  "last_known_good": {
+    "buildnumber": 35,
+    "revision": "ef1c476ad599a0e665b30db79adcf5673ef9eb72",
+    "build_dir": "/home/lenovo/.local/share/resilience-buildbot/artifacts/build-35",
+    "backend_digest": "sha256:9ef7d7d51523d4aa758ca3ecbc141265615ccf5f72ed0e24b7163b8d7eced1cc",
+    "frontend_digest": "sha256:26cd6b8c53e35cd845246826213ddd9ed388ba953f704ea7dfaf6fada4ac83f1",
+    "history_digest": "sha256:9ef7d7d51523d4aa758ca3ecbc141265615ccf5f72ed0e24b7163b8d7eced1cc",
+    "endpoint": "http://127.0.0.1:8086",
+    "verified_at": "2026-12-06T16:41:28.700004Z"
+  },
+  "rolled_back_release": {
+    "status": "ROLLED_BACK",
+    "reason": "Automatic rollback after failed candidate deployment",
+    "failed_release": {
+      "buildnumber": 1035,
+      "revision": "ef1c476ad599a0e665b30db79adcf5673ef9eb72",
+      "backend_digest": "sha256:9ef7d7d51523d4aa758ca3ecbc141265615ccf5f72ed0e24b7163b8d7eced1cc",
+      "frontend_digest": "sha256:26cd6b8c53e35cd845246826213ddd9ed388ba953f704ea7dfaf6fada4ac83f1",
+      "history_digest": "sha256:9ef7d7d51523d4aa758ca3ecbc141265615ccf5f72ed0e24b7163b8d7eced1cc",
+      "failed_at": "2026-12-06T16:49:44.281732Z",
+      "reason": "Health/readiness verification failed after submission"
+    },
+    "restored_build": 35,
+    "restored_revision": "ef1c476ad599a0e665b30db79adcf5673ef9eb72",
+    "backend_digest": "sha256:9ef7d7d51523d4aa758ca3ecbc141265615ccf5f72ed0e24b7163b8d7eced1cc",
+    "frontend_digest": "sha256:26cd6b8c53e35cd845246826213ddd9ed388ba953f704ea7dfaf6fada4ac83f1",
+    "history_digest": "sha256:9ef7d7d51523d4aa758ca3ecbc141265615ccf5f72ed0e24b7163b8d7eced1cc",
+    "rollback_started_at": "2026-12-06T16:49:44.282466Z",
+    "restored_at": "2026-12-06T16:49:59.560355Z",
+    "rollback_duration_ms": 13699.4,
+    "verification": {
+      "ready": true,
+      "backend_allocs": [
+        [
+          "42b524c4",
+          "ef1c476ad599a0e665b30db79adcf5673ef9eb72"
+        ],
+        [
+          "cea80625",
+          "ef1c476ad599a0e665b30db79adcf5673ef9eb72"
+        ]
+      ],
+      "history_count": 1,
+      "frontend_count": 1
+    }
+  },
+  "requests_ok": 35,
+  "requests_failed": 2,
+  "sqlite_persisted_incidents": 2,
+  "sqlite_persisted_deployments": 0,
+  "final_ready": {
+    "status": "ready",
+    "updated_at": "2026-12-06T16:49:59.809196Z"
+  },
+  "final_version": {
+    "version": "0.0.0",
+    "commit": "ef1c476ad599a0e665b30db79adcf5673ef9eb72",
+    "updated_at": "2026-12-06T16:49:59.811384Z"
+  },
+  "status": "passed"
+}

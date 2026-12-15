@@ -1,0 +1,1 @@
+RAM total/free GiB 15.71 2.82 C: free GiB 51.7 logical CPUs 16

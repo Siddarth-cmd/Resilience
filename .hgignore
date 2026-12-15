@@ -1,0 +1,12 @@
+syntax: regexp
+(^|/)(\.git|\.venv|node_modules|dist|__pycache__|\.ruff_cache|\.pytest_cache|\.resilience|coverage)(/|$)
+(^|/)\.env($|\.(?!example$))
+\.(sqlite3?|db)(-wal|-shm|-journal)?$
+\.(pyc|pem|key|pfx)$
+(^|/)\.coverage($|\.)
+
+# Phase 3 private and generated files
+syntax: regexp
+(^|/)(\.docker|\.config/containers|\.aws|\.ssh|\.secrets|secrets|credentials|build|htmlcov|\.cache|venv|\.tox)(/|$)
+(^|/)(auth\.json|\.npmrc|\.netrc|\.pypirc|id_(rsa|dsa|ed25519|ecdsa)|credentials(\.[^/]*)?|nomad[-_.](acl[-_.])?token([^/]*)?)$
+(^|/)[^/]+\.(token|p12|jks|kubeconfig|tsbuildinfo)$

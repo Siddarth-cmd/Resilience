@@ -1,0 +1,32 @@
+FROM cgr.dev/chainguard/python:latest-dev@sha256:b00f13b4fa2adacf63ae845c9189b0d124577fb3e00fc90cbe0190bb6bd9f5c3 AS dependencies
+USER 0
+COPY requirements-runtime.lock /tmp/requirements.lock
+RUN python -m venv /opt/venv && /opt/venv/bin/pip install --no-cache-dir --only-binary=:all: -r /tmp/requirements.lock && /opt/venv/bin/pip check
+WORKDIR /srv
+COPY app ./app
+COPY history/server.py ./history/server.py
+COPY history/client.py ./app/remote_store.py
+# The API uses the remote writer. The history process keeps the SQLite implementation.
+RUN sed -i 's/from .storage import Store/from .remote_store import Store/;s/GIT_COMMIT_SHA/HG_CHANGESET/g' app/main.py
+COPY history/client.py ./history/client.py
+RUN sed -i 's/from .models import History/from app.models import History/' history/client.py && \
+    sed -i '/^import os/a from pathlib import Path as SecretPath' app/remote_store.py history/client.py history/server.py && \
+    sed -i 's@os.environ\["HISTORY_TOKEN"\]@SecretPath("/run/secrets/history-token").read_text().strip()@g' app/remote_store.py history/client.py history/server.py && \
+    chown -R 0:0 /srv /opt/venv && find /srv -type d -exec chmod 0755 {} + && find /srv -type f -exec chmod 0644 {} + && \
+    install -d -o 10001 -g 10001 /data
+
+FROM cgr.dev/chainguard/python:latest@sha256:a60f60d6c19d4a9244ad739fbab8927df8f885a7779bfb160f842d7970a7a334
+ARG APP_VERSION=0.1.0
+ARG HG_CHANGESET
+ARG BUILD_TIMESTAMP
+ENV PATH="/opt/venv/bin:$PATH" PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 RESILIENCE_DB_PATH=/data/history.sqlite3 APP_VERSION=$APP_VERSION HG_CHANGESET=$HG_CHANGESET
+LABEL org.opencontainers.image.title="resilience-backend" org.opencontainers.image.version=$APP_VERSION org.opencontainers.image.revision=$HG_CHANGESET org.opencontainers.image.created=$BUILD_TIMESTAMP
+COPY --from=dependencies /opt/venv /opt/venv
+COPY --from=dependencies /srv /srv
+COPY --from=dependencies --chown=10001:10001 /data /data
+WORKDIR /srv
+USER 10001:10001
+EXPOSE 8000
+ENTRYPOINT []
+HEALTHCHECK --interval=10s --timeout=4s --start-period=10s CMD ["python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/readyz',timeout=2).close()"]
+CMD ["uvicorn","app.main:app","--host","0.0.0.0","--port","8000","--no-access-log"]

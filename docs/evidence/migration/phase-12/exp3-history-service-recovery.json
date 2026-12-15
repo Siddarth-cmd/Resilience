@@ -1,0 +1,15 @@
+{
+  "id": "exp3-history-service-recovery",
+  "title": "History Service Recovery & SQLite Persistence",
+  "target_job": "resilience-cd-history",
+  "target_alloc": "62563541",
+  "marker": "phase12-exp3-1796575665",
+  "degraded_503_observed": true,
+  "restarts_before": 0,
+  "restarts_after": 1,
+  "total_recovery_ms": 22980.6,
+  "single_writer_count": 1,
+  "sqlite_record_persisted": true,
+  "status": "passed",
+  "verified_at": "2026-12-06T16:48:10.989240Z"
+}

@@ -1,0 +1,14 @@
+**
+!package.json
+!package-lock.json
+!index.html
+!tsconfig.json
+!vite.config.ts
+!src/
+!src/*.ts
+!src/*.tsx
+!src/*.css
+!nginx.conf
+
+!podman-nginx.conf
+!podman-entry.sh

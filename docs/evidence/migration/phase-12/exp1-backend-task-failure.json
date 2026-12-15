@@ -1,0 +1,23 @@
+{
+  "id": "exp1-backend-task-failure",
+  "title": "Backend Task Failure & In-Place Restart",
+  "recovery_mode": "in_place_task_restart",
+  "target_job": "resilience-cd-backend",
+  "target_alloc": "caff71b4",
+  "same_alloc_id_preserved": true,
+  "restarts_before": 1,
+  "restarts_after": 2,
+  "restart_ms": 17743.9,
+  "total_recovery_ms": 17894.2,
+  "requests_ok": 12,
+  "requests_failed": 0,
+  "prometheus_alerts_observed": [
+    {
+      "name": "ResilienceBackendTargetDown",
+      "state": "pending",
+      "alloc": "caff71b4"
+    }
+  ],
+  "status": "passed",
+  "verified_at": "2026-12-07T12:51:58.508498Z"
+}

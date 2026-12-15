@@ -1,0 +1,915 @@
+{
+  ".env.example": {
+    "kubernetes": [
+      8
+    ],
+    "jenkins": [
+      5
+    ]
+  },
+  "compose.yaml": {
+    "git": [
+      4
+    ]
+  },
+  "README.md": {
+    "docker": [
+      27,
+      63,
+      65
+    ],
+    "compose": [
+      27
+    ],
+    "kubernetes": [
+      9,
+      67
+    ],
+    "jenkins": [
+      27
+    ]
+  },
+  "backend/Dockerfile": {
+    "git": [
+      7,
+      9,
+      10
+    ]
+  },
+  "backend/app/integrations.py": {
+    "kubernetes": [
+      59,
+      63,
+      65,
+      75,
+      79
+    ],
+    "jenkins": [
+      83,
+      84,
+      87
+    ],
+    "trivy": [
+      106
+    ]
+  },
+  "backend/app/main.py": {
+    "git": [
+      59
+    ],
+    "kubernetes": [
+      108,
+      116
+    ],
+    "jenkins": [
+      109
+    ],
+    "trivy": [
+      110
+    ]
+  },
+  "docs/API_CONTRACT.md": {
+    "git": [
+      7
+    ],
+    "kubernetes": [
+      9,
+      18,
+      24
+    ],
+    "jenkins": [
+      25,
+      32
+    ],
+    "trivy": [
+      11,
+      27
+    ]
+  },
+  "docs/ARCHITECTURE.md": {
+    "git": [
+      17,
+      51,
+      55
+    ],
+    "github": [
+      17
+    ],
+    "docker": [
+      5,
+      20,
+      55,
+      70
+    ],
+    "compose": [
+      70
+    ],
+    "kubernetes": [
+      3,
+      5,
+      21,
+      45,
+      51,
+      62
+    ],
+    "minikube": [
+      55
+    ],
+    "jenkins": [
+      17,
+      39,
+      45,
+      62
+    ],
+    "trivy": [
+      19,
+      39,
+      62,
+      68
+    ]
+  },
+  "docs/COMMANDS.md": {
+    "git": [
+      13,
+      16,
+      17,
+      18,
+      19,
+      22,
+      26,
+      28,
+      29,
+      36,
+      41,
+      42,
+      43,
+      44,
+      72,
+      110
+    ],
+    "github": [
+      110
+    ],
+    "docker": [
+      5,
+      22,
+      28,
+      31,
+      77,
+      79,
+      82,
+      85,
+      86,
+      87,
+      88,
+      91,
+      104,
+      107,
+      110,
+      161
+    ],
+    "compose": [
+      28,
+      31,
+      88
+    ],
+    "kubernetes": [
+      3,
+      5,
+      99
+    ],
+    "kubectl": [
+      28,
+      31,
+      101
+    ],
+    "minikube": [
+      28,
+      31,
+      98,
+      99,
+      100,
+      110
+    ],
+    "jenkins": [
+      22,
+      28,
+      31,
+      95,
+      103,
+      104,
+      110
+    ],
+    "trivy": [
+      28,
+      31,
+      106,
+      107,
+      110
+    ]
+  },
+  "docs/DECISIONS.md": {
+    "git": [
+      18
+    ],
+    "docker": [
+      5,
+      19
+    ],
+    "kubernetes": [
+      3,
+      5,
+      30
+    ],
+    "jenkins": [
+      13,
+      20,
+      21
+    ],
+    "trivy": [
+      21
+    ]
+  },
+  "docs/DOCKER_GUIDE.md": {
+    "git": [
+      24,
+      25
+    ],
+    "docker": [
+      11,
+      14,
+      15,
+      26,
+      27,
+      29,
+      31,
+      32,
+      33,
+      34,
+      36,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      54,
+      55,
+      64
+    ],
+    "compose": [
+      1,
+      7,
+      26,
+      27,
+      29,
+      31,
+      32,
+      33,
+      34,
+      36,
+      47,
+      48,
+      49,
+      52,
+      54,
+      55,
+      58,
+      62
+    ],
+    "kubernetes": [
+      62
+    ],
+    "jenkins": [
+      7
+    ]
+  },
+  "docs/ENVIRONMENT.md": {
+    "git": [
+      9,
+      17,
+      19,
+      31,
+      41,
+      47
+    ],
+    "github": [
+      41
+    ],
+    "docker": [
+      9,
+      17,
+      37,
+      42,
+      47,
+      49
+    ],
+    "compose": [
+      9,
+      37
+    ],
+    "kubernetes": [
+      39,
+      47,
+      49
+    ],
+    "kubectl": [
+      39
+    ],
+    "minikube": [
+      17,
+      39,
+      47
+    ],
+    "jenkins": [
+      9,
+      17,
+      40,
+      49
+    ],
+    "trivy": [
+      17,
+      41
+    ]
+  },
+  "docs/EVIDENCE.md": {
+    "git": [
+      13,
+      20
+    ],
+    "docker": [
+      5,
+      13,
+      22,
+      39
+    ],
+    "compose": [
+      22,
+      39
+    ],
+    "kubernetes": [
+      3,
+      5,
+      29
+    ],
+    "jenkins": [
+      13
+    ]
+  },
+  "docs/KUBERNETES_GUIDE.md": {
+    "docker": [
+      1,
+      3,
+      22
+    ],
+    "compose": [
+      3,
+      7,
+      25
+    ],
+    "kubernetes": [
+      1,
+      25
+    ],
+    "kubectl": [
+      22
+    ]
+  },
+  "docs/PROGRESS.md": {
+    "git": [
+      14,
+      35
+    ],
+    "docker": [
+      5,
+      14,
+      22,
+      33
+    ],
+    "kubernetes": [
+      3,
+      5,
+      23
+    ],
+    "jenkins": [
+      24
+    ]
+  },
+  "docs/TEST_RESULTS.md": {
+    "git": [
+      13,
+      19,
+      20,
+      21,
+      40
+    ],
+    "docker": [
+      5,
+      13,
+      24,
+      25,
+      42
+    ],
+    "compose": [
+      24,
+      66
+    ],
+    "kubernetes": [
+      3,
+      5,
+      42
+    ],
+    "kubectl": [
+      28
+    ],
+    "minikube": [
+      31
+    ],
+    "jenkins": [
+      32
+    ],
+    "trivy": [
+      31
+    ]
+  },
+  "docs/TEST_STRATEGY.md": {
+    "trivy": [
+      20
+    ]
+  },
+  "docs/evidence/phase3-loopback.txt": {
+    "kubernetes": [
+      11,
+      12,
+      13,
+      32,
+      33,
+      34
+    ]
+  },
+  "docs/evidence/phase-04/http-retry.txt": {
+    "kubernetes": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ]
+  },
+  "docs/evidence/phase-04/webkit-final.txt": {
+    "kubernetes": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      42,
+      43,
+      48,
+      58,
+      60,
+      61,
+      80,
+      83,
+      84
+    ]
+  },
+  "docs/evidence/phase-04/webkit.txt": {
+    "kubernetes": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      42,
+      43,
+      48,
+      59,
+      61,
+      63,
+      72,
+      73,
+      75
+    ]
+  },
+  "docs/evidence/phase-05/backend-coverage.xml": {
+    "git": [
+      4
+    ],
+    "github": [
+      4
+    ]
+  },
+  "docs/evidence/phase-05/backend.xml": {
+    "kubernetes": [
+      1
+    ],
+    "jenkins": [
+      1
+    ],
+    "trivy": [
+      1
+    ]
+  },
+  "docs/evidence/phase-05/e2e.txt": {
+    "kubernetes": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      42,
+      43,
+      48,
+      58,
+      59,
+      63,
+      80,
+      81,
+      84
+    ]
+  },
+  "docs/evidence/phase-05/frontend-coverage/lcov-report/api.ts.html": {
+    "kubernetes": [
+      382,
+      383,
+      384
+    ]
+  },
+  "docs/evidence/phase-05/frontend-coverage/lcov-report/base.css": {
+    "git": [
+      41
+    ],
+    "github": [
+      41
+    ]
+  },
+  "docs/evidence/phase-05/frontend-coverage/lcov-report/readex-pro-license.txt": {
+    "git": [
+      1
+    ],
+    "github": [
+      1
+    ]
+  },
+  "docs/evidence/phase-05/frontend-coverage/lcov-report/workspace.tsx.html": {
+    "git": [
+      1600,
+      1639,
+      1891
+    ],
+    "kubernetes": [
+      1650,
+      1652,
+      1656,
+      1809,
+      1968,
+      1972,
+      2072
+    ],
+    "jenkins": [
+      1651,
+      1998,
+      1999
+    ],
+    "trivy": [
+      1653,
+      2017
+    ]
+  },
+  "docs/evidence/phase-06/browser-8082.txt": {
+    "kubernetes": [
+      4,
+      5
+    ],
+    "jenkins": [
+      4,
+      6
+    ],
+    "trivy": [
+      4,
+      7
+    ]
+  },
+  "docs/evidence/phase-06/build-attempt.txt": {
+    "docker": [
+      3
+    ]
+  },
+  "docs/evidence/phase-06/build-retry.txt": {
+    "docker": [
+      3
+    ]
+  },
+  "docs/evidence/phase-06/compose-config.txt": {
+    "git": [
+      10,
+      36,
+      69
+    ],
+    "docker": [
+      6,
+      32
+    ]
+  },
+  "docs/evidence/phase-06/container-smoke.txt": {
+    "compose": [
+      16
+    ],
+    "kubernetes": [
+      8,
+      9
+    ],
+    "jenkins": [
+      8,
+      10
+    ],
+    "trivy": [
+      8,
+      11
+    ]
+  },
+  "docs/evidence/phase-06/engine.txt": {
+    "docker": [
+      2
+    ]
+  },
+  "docs/evidence/phase-06/environment.txt": {
+    "docker": [
+      2
+    ],
+    "compose": [
+      2,
+      8
+    ],
+    "jenkins": [
+      7
+    ]
+  },
+  "docs/evidence/phase-06/full-smoke-codex.txt": {
+    "docker": [
+      1,
+      6,
+      7,
+      23,
+      27
+    ],
+    "compose": [
+      6,
+      13,
+      14
+    ]
+  },
+  "docs/evidence/phase-06/host-verification.md": {
+    "git": [
+      11
+    ],
+    "docker": [
+      5,
+      13
+    ],
+    "compose": [
+      5,
+      11,
+      13
+    ]
+  },
+  "docs/evidence/phase-06/ps.txt": {
+    "docker": [
+      1
+    ]
+  },
+  "frontend/compose-smoke.mjs": {
+    "docker": [
+      8,
+      15,
+      16,
+      22
+    ],
+    "compose": [
+      1,
+      8,
+      13,
+      27,
+      32,
+      52,
+      57,
+      64
+    ],
+    "kubernetes": [
+      44
+    ]
+  },
+  "frontend/Dockerfile": {
+    "git": [
+      9,
+      11
+    ]
+  },
+  "frontend/package-lock.json": {
+    "git": [
+      193,
+      194,
+      213,
+      214,
+      237,
+      238,
+      265,
+      266,
+      289,
+      290,
+      314,
+      315,
+      352,
+      361,
+      421,
+      1334,
+      1335,
+      2061,
+      2343,
+      2861,
+      2862,
+      2897,
+      2918,
+      2964,
+      2984,
+      3012,
+      3015,
+      3016,
+      3321,
+      3477
+    ],
+    "github": [
+      193,
+      194,
+      213,
+      214,
+      237,
+      238,
+      265,
+      266,
+      289,
+      290,
+      314,
+      315,
+      352,
+      361,
+      421,
+      1334,
+      1335,
+      2061,
+      2343,
+      2861,
+      2862,
+      2897,
+      2918,
+      2964,
+      2984,
+      3012,
+      3015,
+      3016,
+      3321,
+      3477
+    ]
+  },
+  "frontend/phase4-smoke.mjs": {
+    "kubernetes": [
+      55,
+      72,
+      73,
+      74
+    ],
+    "jenkins": [
+      55
+    ],
+    "trivy": [
+      55
+    ]
+  },
+  "frontend/src/api.ts": {
+    "kubernetes": [
+      54,
+      55,
+      56
+    ]
+  },
+  "frontend/src/workspace.tsx": {
+    "git": [
+      10,
+      49,
+      301
+    ],
+    "kubernetes": [
+      60,
+      62,
+      66,
+      219,
+      378,
+      382,
+      482
+    ],
+    "jenkins": [
+      61,
+      408,
+      409
+    ],
+    "trivy": [
+      63,
+      427
+    ]
+  },
+  "frontend/tests/workspace.test.tsx": {
+    "kubernetes": [
+      11,
+      12
+    ]
+  },
+  "k8s/base/kustomization.yaml": {
+    "kubernetes": [
+      10,
+      11,
+      12,
+      13
+    ]
+  },
+  "k8s/base/history/client.py": {
+    "kubernetes": [
+      1
+    ]
+  },
+  "scripts/check_backend.py": {
+    "kubernetes": [
+      24,
+      28
+    ]
+  },
+  "scripts/import-lab-images.ps1": {
+    "docker": [
+      8,
+      29,
+      34,
+      39,
+      42,
+      58,
+      59,
+      66,
+      69,
+      72,
+      76,
+      77,
+      79,
+      81,
+      86,
+      90
+    ],
+    "compose": [
+      62
+    ],
+    "kubernetes": [
+      30
+    ],
+    "kubectl": [
+      28,
+      98,
+      100
+    ]
+  },
+  "tests/backend/test_contract.py": {
+    "git": [
+      24
+    ],
+    "kubernetes": [
+      13,
+      70,
+      78
+    ],
+    "jenkins": [
+      14,
+      38,
+      83,
+      84,
+      85
+    ],
+    "trivy": [
+      16,
+      93,
+      95
+    ]
+  },
+  "tests/backend/test_lab_history.py": {
+    "kubernetes": [
+      1
+    ]
+  },
+  "tests/backend/test_phase3.py": {
+    "jenkins": [
+      25,
+      29,
+      30
+    ]
+  }
+}

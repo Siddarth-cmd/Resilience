@@ -1,0 +1,24 @@
+{
+  "buildnumber": 29,
+  "revision": "b44fc33446e7acc5aab9ea9b9cf5f6b57bb8b046",
+  "old_backend_allocs": [
+    "ebba85ae",
+    "ff24362a"
+  ],
+  "new_backend_allocs": [
+    "3dbb2639",
+    "4d2cf324"
+  ],
+  "min_healthy_backend_replicas": 1,
+  "requests_ok": 68,
+  "requests_failed": 3,
+  "availability_pct": 95.77,
+  "rolling_update_observed_ms": 20201.5,
+  "total_pipeline_seconds": 141.7,
+  "final_version": {
+    "version": "0.0.0",
+    "commit": "b44fc33446e7acc5aab9ea9b9cf5f6b57bb8b046",
+    "updated_at": "2026-12-06T15:36:02.860976Z"
+  },
+  "status": "passed"
+}

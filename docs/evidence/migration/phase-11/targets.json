@@ -1,0 +1,132 @@
+[
+  {
+    "discoveredLabels": {
+      "__address__": "127.0.0.1:9090",
+      "__always_scrape_classic_histograms__": "false",
+      "__convert_classic_histograms_to_nhcb__": "false",
+      "__metrics_path__": "/metrics",
+      "__scheme__": "http",
+      "__scrape_interval__": "10s",
+      "__scrape_native_histograms__": "false",
+      "__scrape_timeout__": "10s",
+      "environment": "monitoring",
+      "job": "prometheus",
+      "service": "prometheus"
+    },
+    "labels": {
+      "environment": "monitoring",
+      "instance": "127.0.0.1:9090",
+      "job": "prometheus",
+      "service": "prometheus"
+    },
+    "scrapePool": "prometheus",
+    "scrapeUrl": "http://127.0.0.1:9090/metrics",
+    "globalUrl": "http://JARVIS:9090/metrics",
+    "lastError": "",
+    "lastScrape": "2026-12-06T09:05:36.591077074Z",
+    "lastScrapeDuration": 0.005524999,
+    "health": "up",
+    "scrapeInterval": "10s",
+    "scrapeTimeout": "10s"
+  },
+  {
+    "discoveredLabels": {
+      "__address__": "127.0.0.1:22081",
+      "__always_scrape_classic_histograms__": "false",
+      "__convert_classic_histograms_to_nhcb__": "false",
+      "__meta_filepath": "/etc/prometheus/targets/cd-targets.json",
+      "__metrics_path__": "/metrics",
+      "__scheme__": "http",
+      "__scrape_interval__": "10s",
+      "__scrape_native_histograms__": "false",
+      "__scrape_timeout__": "10s",
+      "allocation": "f4909142",
+      "environment": "cd",
+      "job": "resilience-cd-backend",
+      "job_id": "resilience-cd-backend",
+      "service": "resilience-backend"
+    },
+    "labels": {
+      "allocation": "f4909142",
+      "environment": "cd",
+      "instance": "127.0.0.1:22081",
+      "job": "resilience-cd-backend",
+      "job_id": "resilience-cd-backend",
+      "service": "resilience-backend"
+    },
+    "scrapePool": "resilience-cd-backend",
+    "scrapeUrl": "http://127.0.0.1:22081/metrics",
+    "globalUrl": "http://JARVIS:22081/metrics",
+    "lastError": "",
+    "lastScrape": "2026-12-06T09:05:33.724482263Z",
+    "lastScrapeDuration": 0.005219569,
+    "health": "up",
+    "scrapeInterval": "10s",
+    "scrapeTimeout": "10s"
+  },
+  {
+    "discoveredLabels": {
+      "__address__": "127.0.0.1:31788",
+      "__always_scrape_classic_histograms__": "false",
+      "__convert_classic_histograms_to_nhcb__": "false",
+      "__meta_filepath": "/etc/prometheus/targets/cd-targets.json",
+      "__metrics_path__": "/metrics",
+      "__scheme__": "http",
+      "__scrape_interval__": "10s",
+      "__scrape_native_histograms__": "false",
+      "__scrape_timeout__": "10s",
+      "allocation": "891c591d",
+      "environment": "cd",
+      "job": "resilience-cd-backend",
+      "job_id": "resilience-cd-backend",
+      "service": "resilience-backend"
+    },
+    "labels": {
+      "allocation": "891c591d",
+      "environment": "cd",
+      "instance": "127.0.0.1:31788",
+      "job": "resilience-cd-backend",
+      "job_id": "resilience-cd-backend",
+      "service": "resilience-backend"
+    },
+    "scrapePool": "resilience-cd-backend",
+    "scrapeUrl": "http://127.0.0.1:31788/metrics",
+    "globalUrl": "http://JARVIS:31788/metrics",
+    "lastError": "",
+    "lastScrape": "2026-12-06T09:05:36.829713799Z",
+    "lastScrapeDuration": 0.00433581,
+    "health": "up",
+    "scrapeInterval": "10s",
+    "scrapeTimeout": "10s"
+  },
+  {
+    "discoveredLabels": {
+      "__address__": "127.0.0.1:9105",
+      "__always_scrape_classic_histograms__": "false",
+      "__convert_classic_histograms_to_nhcb__": "false",
+      "__metrics_path__": "/metrics",
+      "__scheme__": "http",
+      "__scrape_interval__": "10s",
+      "__scrape_native_histograms__": "false",
+      "__scrape_timeout__": "10s",
+      "environment": "cd",
+      "job": "resilience-collector",
+      "service": "resilience-collector"
+    },
+    "labels": {
+      "environment": "cd",
+      "instance": "127.0.0.1:9105",
+      "job": "resilience-collector",
+      "service": "resilience-collector"
+    },
+    "scrapePool": "resilience-collector",
+    "scrapeUrl": "http://127.0.0.1:9105/metrics",
+    "globalUrl": "http://JARVIS:9105/metrics",
+    "lastError": "",
+    "lastScrape": "2026-12-06T09:05:39.439005949Z",
+    "lastScrapeDuration": 0.000851125,
+    "health": "up",
+    "scrapeInterval": "10s",
+    "scrapeTimeout": "10s"
+  }
+]

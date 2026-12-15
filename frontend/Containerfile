@@ -1,0 +1,22 @@
+FROM docker.io/library/node:24.12.0-bookworm-slim@sha256:7326fb2dbdce998edd72140946851be64ef4a643e8715e138ca467e8e9d92c99 AS build
+WORKDIR /build
+COPY package*.json ./
+RUN npm ci --no-audit --no-fund
+COPY . .
+RUN npm run typecheck && npm run build
+FROM docker.io/nginxinc/nginx-unprivileged:alpine-slim@sha256:a8cb0f33d51fa107c96fd2bd3a71aaf564ec131e9d2bdf8700944f0ed8b170d7
+ARG APP_VERSION=0.1.0
+ARG HG_CHANGESET
+ARG BUILD_TIMESTAMP
+LABEL org.opencontainers.image.title="resilience-frontend" org.opencontainers.image.version=$APP_VERSION org.opencontainers.image.revision=$HG_CHANGESET org.opencontainers.image.created=$BUILD_TIMESTAMP
+USER 0
+RUN apk upgrade --no-cache && rm -rf /var/cache/apk/*
+COPY podman-nginx.conf /etc/nginx/resilience.conf.template
+COPY podman-entry.sh /usr/local/bin/resilience-entry.sh
+COPY --from=build /build/dist/ /usr/share/nginx/html/
+RUN chmod 0644 /etc/nginx/resilience.conf.template && chmod 0755 /usr/local/bin/resilience-entry.sh
+USER 101:101
+EXPOSE 8080
+HEALTHCHECK --interval=10s --timeout=4s --start-period=5s CMD ["wget","-q","--spider","http://127.0.0.1:8080/"]
+ENTRYPOINT ["sh","/usr/local/bin/resilience-entry.sh"]
+CMD ["-g","daemon off;"]

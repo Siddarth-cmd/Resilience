@@ -1,0 +1,13 @@
+{
+  "id": "exp2-allocation-replacement",
+  "title": "Allocation Replacement & Target Refresh",
+  "target_job": "resilience-cd-backend",
+  "old_alloc": "401275bb",
+  "new_alloc": "4bd82219",
+  "replacement_ms": 28639.8,
+  "requests_ok": 17,
+  "requests_failed": 1,
+  "shared_history_status": 200,
+  "status": "passed",
+  "verified_at": "2026-12-06T09:31:10.594382Z"
+}

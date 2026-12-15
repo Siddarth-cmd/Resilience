@@ -1,0 +1,87 @@
+{
+  "updated_at": "2026-12-07T12:51:58.508678Z",
+  "baseline_reconnect_ms": 30066.72,
+  "baselines_untouched": {
+    "phase4_8084_status": 200,
+    "phase5_8085_status": 200
+  },
+  "experiments": [
+    {
+      "id": "exp1-backend-task-failure",
+      "title": "Backend Task Failure & In-Place Restart",
+      "recovery_mode": "in_place_task_restart",
+      "target_job": "resilience-cd-backend",
+      "target_alloc": "caff71b4",
+      "same_alloc_id_preserved": true,
+      "restarts_before": 1,
+      "restarts_after": 2,
+      "restart_ms": 17743.9,
+      "total_recovery_ms": 17894.2,
+      "requests_ok": 12,
+      "requests_failed": 0,
+      "prometheus_alerts_observed": [
+        {
+          "name": "ResilienceBackendTargetDown",
+          "state": "pending",
+          "alloc": "caff71b4"
+        }
+      ],
+      "status": "passed",
+      "verified_at": "2026-12-07T12:51:58.508498Z"
+    },
+    {
+      "id": "exp2-allocation-replacement",
+      "title": "Allocation Replacement & Target Refresh",
+      "target_job": "resilience-cd-backend",
+      "old_alloc": "401275bb",
+      "new_alloc": "4bd82219",
+      "replacement_ms": 28639.8,
+      "requests_ok": 17,
+      "requests_failed": 1,
+      "shared_history_status": 200,
+      "status": "passed",
+      "verified_at": "2026-12-06T09:31:10.594382Z"
+    },
+    {
+      "id": "exp3-history-service-recovery",
+      "title": "History Service Recovery & SQLite Persistence",
+      "target_job": "resilience-cd-history",
+      "target_alloc": "62563541",
+      "marker": "phase12-exp3-1796575665",
+      "degraded_503_observed": true,
+      "restarts_before": 0,
+      "restarts_after": 1,
+      "total_recovery_ms": 22980.6,
+      "single_writer_count": 1,
+      "sqlite_record_persisted": true,
+      "status": "passed",
+      "verified_at": "2026-12-06T16:48:10.989240Z"
+    },
+    {
+      "id": "exp4-controlled-scaling",
+      "title": "Controlled Backend Scaling (2 -> 3 -> 2)",
+      "target_job": "resilience-cd-backend",
+      "scale_out_ms": 32296.7,
+      "scale_in_ms": 20576.6,
+      "traffic_at_3_replicas": {
+        "requests_ok": 8,
+        "requests_failed": 0
+      },
+      "final_replicas": 2,
+      "status": "passed",
+      "verified_at": "2026-12-06T16:49:14.008599Z"
+    },
+    {
+      "id": "exp5-browser-recovery",
+      "title": "Browser UI Reconnection & Recovery",
+      "target_job": "resilience-cd-frontend",
+      "detect_disconnect_ms": 129,
+      "reconnect_ms": 36638,
+      "phase4_baseline_reconnect_ms": 30066.72,
+      "delta_vs_phase4_ms": 6571.28,
+      "containers_stopped": 2,
+      "status": "passed",
+      "verified_at": "2026-12-06T15:50:54.760356Z"
+    }
+  ]
+}

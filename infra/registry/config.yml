@@ -1,0 +1,22 @@
+version: 0.1
+log:
+  fields:
+    service: resilience-registry
+storage:
+  cache:
+    blobdescriptor: inmemory
+  filesystem:
+    rootdirectory: /var/lib/registry
+  delete:
+    enabled: false
+http:
+  addr: :5000
+  headers:
+    X-Content-Type-Options: [nosniff]
+  tls:
+    certificate: /certs/registry.crt
+    key: /certs/registry.key
+auth:
+  htpasswd:
+    realm: RESILIENCE Private Registry
+    path: /auth/htpasswd

@@ -1,0 +1,12 @@
+{
+  "id": "exp5-browser-recovery",
+  "title": "Browser UI Reconnection & Recovery",
+  "target_job": "resilience-cd-frontend",
+  "detect_disconnect_ms": 129,
+  "reconnect_ms": 36638,
+  "phase4_baseline_reconnect_ms": 30066.72,
+  "delta_vs_phase4_ms": 6571.28,
+  "containers_stopped": 2,
+  "status": "passed",
+  "verified_at": "2026-12-06T15:50:54.760356Z"
+}

@@ -1,0 +1,62 @@
+groups:
+  - name: resilience-cd-alerts
+    rules:
+      - alert: ResilienceBackendTargetDown
+        expr: up{job="resilience-cd-backend"} == 0
+        for: 20s
+        labels:
+          severity: critical
+          environment: cd
+        annotations:
+          summary: "CD backend allocation target unreachable"
+          description: "Prometheus cannot scrape {{ $labels.instance }} (alloc {{ $labels.allocation }})."
+
+      - alert: ResilienceBackendReplicasDegraded
+        expr: resilience_cd_backend_replicas_running < 2
+        for: 20s
+        labels:
+          severity: warning
+          environment: cd
+        annotations:
+          summary: "CD backend replica count below desired (2)"
+          description: "Currently running {{ $value }} backend allocations."
+
+      - alert: ResilienceHistoryUnavailable
+        expr: resilience_cd_history_healthy == 0
+        for: 15s
+        labels:
+          severity: critical
+          environment: cd
+        annotations:
+          summary: "CD history service unavailable"
+          description: "Dedicated single-writer SQLite history service is not healthy."
+
+      - alert: ResilienceElevatedHttpErrorRate
+        expr: sum(rate(resilience_http_requests_total{status_class="5xx"}[2m])) / clamp_min(sum(rate(resilience_http_requests_total[2m])), 0.001) > 0.05
+        for: 30s
+        labels:
+          severity: warning
+          environment: cd
+        annotations:
+          summary: "Elevated HTTP 5xx error rate (>5%)"
+          description: "HTTP 5xx ratio is {{ $value }} over 2m."
+
+      - alert: ResilienceElevatedLatencyP95
+        expr: histogram_quantile(0.95, sum by (le) (rate(resilience_http_duration_seconds_bucket[2m]))) > 0.5
+        for: 30s
+        labels:
+          severity: warning
+          environment: cd
+        annotations:
+          summary: "Elevated HTTP p95 latency (>500ms)"
+          description: "p95 request latency is {{ $value }}s."
+
+      - alert: ResilienceStaleTelemetryCollector
+        expr: (time() - resilience_collector_last_success_timestamp_seconds) > 60
+        for: 20s
+        labels:
+          severity: warning
+          environment: cd
+        annotations:
+          summary: "Host telemetry collector stale (>60s)"
+          description: "Last successful collection was {{ $value }}s ago."

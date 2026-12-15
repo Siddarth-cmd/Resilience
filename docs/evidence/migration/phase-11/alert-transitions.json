@@ -1,0 +1,33 @@
+[
+  {
+    "phase": "before",
+    "alerts": []
+  },
+  {
+    "phase": "pending",
+    "t_sec": 18,
+    "alerts": [
+      {
+        "name": "ResilienceBackendTargetDown",
+        "state": "pending",
+        "alloc": "891c591d"
+      }
+    ]
+  },
+  {
+    "phase": "firing",
+    "t_sec": 39,
+    "alerts": [
+      {
+        "name": "ResilienceBackendTargetDown",
+        "state": "firing",
+        "alloc": "891c591d"
+      }
+    ]
+  },
+  {
+    "phase": "resolved",
+    "t_sec": 6,
+    "alerts": []
+  }
+]

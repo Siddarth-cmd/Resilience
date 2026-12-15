@@ -1,0 +1,34 @@
+wsl --status (exit -1)
+Access is denied. 
+
+Error code: Wsl/E_ACCESSDENIED
+
+
+wsl --list --verbose (exit -1)
+Access is denied. 
+
+Error code: Wsl/E_ACCESSDENIED
+
+
+wsl --list --online (exit -1)
+Access is denied. 
+
+Error code: Wsl/E_ACCESSDENIED
+
+
+wsl --version (exit 0)
+WSL version: 2.7.11.0
+
+Kernel version: 6.18.33.2-2
+
+WSLg version: 1.0.73.2
+
+MSRDC version: 1.2.7214
+
+Direct3D version: 1.611.1-81528511
+
+DXCore version: 10.0.26100.1-240331-1435.ge-release
+
+Windows version: 10.0.26300.9974
+
+

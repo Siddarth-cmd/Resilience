@@ -1,0 +1,6 @@
+fastapi
+pydantic
+uvicorn
+prometheus-client
+httpx
+pytest

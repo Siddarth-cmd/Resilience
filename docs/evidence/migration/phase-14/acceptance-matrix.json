@@ -1,0 +1,332 @@
+{
+  "generated_at": "2026-12-06T15:52:17.030099Z",
+  "total_checks": 36,
+  "passed": 36,
+  "failed": 0,
+  "checks": [
+    {
+      "id": 1,
+      "area": "Source Control",
+      "name": "Authoritative Mercurial repository verified",
+      "status": "PASS",
+      "detail": "checked 32 changesets with 226 changes to 153 files",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:51:28.628828Z"
+    },
+    {
+      "id": 2,
+      "area": "Source Control",
+      "name": "Private source repository synchronization verified",
+      "status": "PASS",
+      "detail": "In sync with /home/lenovo/repos/resilience",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:51:28.783127Z"
+    },
+    {
+      "id": 3,
+      "area": "CI",
+      "name": "HgPoller automatic triggering",
+      "status": "PASS",
+      "detail": "Latest successful Buildbot build #30",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:51:28.807224Z"
+    },
+    {
+      "id": 4,
+      "area": "CI",
+      "name": "Isolated worker checkout",
+      "status": "PASS",
+      "detail": "Buildbot Stage 1 Hg checkout passed",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:51:28.807238Z"
+    },
+    {
+      "id": 5,
+      "area": "CI",
+      "name": "Backend lint",
+      "status": "PASS",
+      "detail": "All checks passed!",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:51:28.821171Z"
+    },
+    {
+      "id": 6,
+      "area": "CI",
+      "name": "Backend tests and coverage",
+      "status": "PASS",
+      "detail": "21 passed in 0.90s",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:51:30.171676Z"
+    },
+    {
+      "id": 7,
+      "area": "CI",
+      "name": "Frontend lint",
+      "status": "PASS",
+      "detail": "oxlint 0 warnings/errors",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:51:30.232400Z"
+    },
+    {
+      "id": 8,
+      "area": "CI",
+      "name": "TypeScript checking",
+      "status": "PASS",
+      "detail": "tsc --noEmit clean",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:51:30.457291Z"
+    },
+    {
+      "id": 9,
+      "area": "CI",
+      "name": "Frontend tests",
+      "status": "PASS",
+      "detail": "13/13 Vitest tests passed",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:51:32.633609Z"
+    },
+    {
+      "id": 10,
+      "area": "CI",
+      "name": "Production build",
+      "status": "PASS",
+      "detail": "Buildbot Stage 8 + local Vite dist verified",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:51:32.633757Z"
+    },
+    {
+      "id": 11,
+      "area": "Security",
+      "name": "Backend OCI build",
+      "status": "PASS",
+      "detail": "Chainguard Python 3.15.2 Wolfi OCI build passed",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:51:32.633773Z"
+    },
+    {
+      "id": 12,
+      "area": "Security",
+      "name": "Frontend OCI build",
+      "status": "PASS",
+      "detail": "Patched Nginx Alpine Slim OCI build passed",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:51:32.633777Z"
+    },
+    {
+      "id": 13,
+      "area": "Security",
+      "name": "Genuine backend vulnerability scan",
+      "status": "PASS",
+      "detail": "Build #30 backend: 0 Crit/High (counts=None)",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:51:32.633961Z"
+    },
+    {
+      "id": 14,
+      "area": "Security",
+      "name": "Genuine frontend vulnerability scan",
+      "status": "PASS",
+      "detail": "Build #30 frontend: 0 Crit/High (counts=None)",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:51:32.633966Z"
+    },
+    {
+      "id": 15,
+      "area": "Security",
+      "name": "Fail-closed rejection of prohibited findings",
+      "status": "PASS",
+      "detail": "Phase 7 Build #6 gate BLOCKED verified (sha256=8bf277b761a9)",
+      "evidence": "/home/lenovo/projects/resilience/docs/evidence/migration/phase-07/build6-gate/aggregate-gate.json",
+      "checked_at": "2026-12-06T15:51:32.634833Z"
+    },
+    {
+      "id": 16,
+      "area": "Security",
+      "name": "Missing, invalid or stale security evidence rejection",
+      "status": "PASS",
+      "detail": "smoke-grype.sh 7/7 negative fixture tests passed",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:52:06.198376Z"
+    },
+    {
+      "id": 17,
+      "area": "Registry",
+      "name": "Authenticated TLS registry access",
+      "status": "PASS",
+      "detail": "HTTPS TLS catalog returned HTTP 200",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:52:06.271080Z"
+    },
+    {
+      "id": 18,
+      "area": "Registry",
+      "name": "Unauthorized registry access rejection",
+      "status": "PASS",
+      "detail": "Unauthenticated catalog returned HTTP 401",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:52:06.271092Z"
+    },
+    {
+      "id": 19,
+      "area": "Registry",
+      "name": "Approved image publication and digest verification",
+      "status": "PASS",
+      "detail": "Backend sha256:c1bdf788d9bd (HTTP 200), Frontend sha256:3c5a7250b2b3 (HTTP 200)",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:52:06.433265Z"
+    },
+    {
+      "id": 20,
+      "area": "Registry",
+      "name": "Immutable release identity protection",
+      "status": "PASS",
+      "detail": "Immutable overwrite check verified (sha256=2b4ea047bbba)",
+      "evidence": "/home/lenovo/projects/resilience/docs/evidence/migration/phase-08-remediation/immutable-overwrite-check.log",
+      "checked_at": "2026-12-06T15:52:06.434989Z"
+    },
+    {
+      "id": 21,
+      "area": "CD",
+      "name": "Automatic approved-release deployment",
+      "status": "PASS",
+      "detail": "Build #30 Stage 18 Nomad deployment passed",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:52:06.437547Z"
+    },
+    {
+      "id": 22,
+      "area": "CD",
+      "name": "Nomad least-privilege authorization",
+      "status": "PASS",
+      "detail": "Non-CD job resilience-backend rejected; CD allowlist enforced",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:52:06.559661Z"
+    },
+    {
+      "id": 23,
+      "area": "CD",
+      "name": "Healthy backend replica convergence",
+      "status": "PASS",
+      "detail": "resilience-cd-backend running allocations: 2",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:52:06.559679Z"
+    },
+    {
+      "id": 24,
+      "area": "CD",
+      "name": "Shared history and single SQLite writer",
+      "status": "PASS",
+      "detail": "resilience-cd-history=1, resilience-cd-frontend=1",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:52:06.559682Z"
+    },
+    {
+      "id": 25,
+      "area": "CD",
+      "name": "Persistent record survival",
+      "status": "PASS",
+      "detail": "Persisted SQLite incidents count=1 (survived reboot)",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:52:06.566446Z"
+    },
+    {
+      "id": 26,
+      "area": "Monitoring",
+      "name": "Individual Prometheus scrape target health",
+      "status": "PASS",
+      "detail": "Prometheus CD backend targets UP: 2/2",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:52:06.567153Z"
+    },
+    {
+      "id": 27,
+      "area": "Monitoring",
+      "name": "Genuine Grafana data visualization",
+      "status": "PASS",
+      "detail": "Grafana resilience-ops dashboard HTTP 200",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:52:07.092853Z"
+    },
+    {
+      "id": 28,
+      "area": "Monitoring",
+      "name": "Actual alert lifecycle",
+      "status": "PASS",
+      "detail": "pending -> firing -> resolved verified (sha256=0a690ac73922)",
+      "evidence": "/home/lenovo/projects/resilience/docs/evidence/migration/phase-11/alert-transitions.json",
+      "checked_at": "2026-12-06T15:52:07.093460Z"
+    },
+    {
+      "id": 29,
+      "area": "Recovery",
+      "name": "Automatic task restart",
+      "status": "PASS",
+      "detail": "Exp 1: 25347.5 ms",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:52:07.094345Z"
+    },
+    {
+      "id": 30,
+      "area": "Recovery",
+      "name": "Allocation replacement",
+      "status": "PASS",
+      "detail": "Exp 2: 28639.8 ms",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:52:07.094354Z"
+    },
+    {
+      "id": 31,
+      "area": "Recovery",
+      "name": "History recovery and persistent data preservation",
+      "status": "PASS",
+      "detail": "Exp 3: 18923.3 ms",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:52:07.094357Z"
+    },
+    {
+      "id": 32,
+      "area": "Recovery",
+      "name": "Controlled scaling and restoration",
+      "status": "PASS",
+      "detail": "Exp 4: out=17792.8 ms, in=13695.8 ms",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:52:07.094360Z"
+    },
+    {
+      "id": 33,
+      "area": "Recovery",
+      "name": "Automatic browser reconnection",
+      "status": "PASS",
+      "detail": "Exp 5: 36638 ms",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:52:07.094363Z"
+    },
+    {
+      "id": 34,
+      "area": "Recovery",
+      "name": "Successful rolling update and automatic rollback",
+      "status": "PASS",
+      "detail": "Rollout 20201.5 ms; Auto-rollback 19064.6 ms",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:52:07.094366Z"
+    },
+    {
+      "id": 35,
+      "area": "Application",
+      "name": "All ten dashboard pages, responsive layout, light/dark modes & actual infra data",
+      "status": "PASS",
+      "detail": "10/10 pages + mobile captured, console_errors=0",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:52:16.837356Z"
+    },
+    {
+      "id": 36,
+      "area": "Application",
+      "name": "Loopback access and final application revision verification",
+      "status": "PASS",
+      "detail": "HTTP 200, active commit=ff2ecf62023fd0ed04214f997b6f25931a06fc0d, repo_head=ff2ecf62023fd0ed04214f997b6f25931a06fc0d",
+      "evidence": "",
+      "checked_at": "2026-12-06T15:52:17.030054Z"
+    }
+  ]
+}

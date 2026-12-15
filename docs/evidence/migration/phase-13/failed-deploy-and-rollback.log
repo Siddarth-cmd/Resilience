@@ -1,0 +1,69 @@
+=== Stage 15: Validate complete approved release ===
+{
+  "validated": true,
+  "buildnumber": 1035,
+  "revision": "ef1c476ad599a0e665b30db79adcf5673ef9eb72",
+  "backend_digest": "sha256:9ef7d7d51523d4aa758ca3ecbc141265615ccf5f72ed0e24b7163b8d7eced1cc",
+  "frontend_digest": "sha256:26cd6b8c53e35cd845246826213ddd9ed388ba953f704ea7dfaf6fada4ac83f1",
+  "db_age_hours": 10.49
+}
+=== Stage 16: Render and validate Nomad jobspecs ===
+LAB MODE: rendering candidate with deliberately failing backend readiness path
+Rendered digest-pinned jobspecs to /tmp/resilience-lab-failed-0oa6yeai/deployment/jobs
+Job validation successful
+Job validation successful
+Job validation successful
+=== Stage 17: Nomad deployment planning ===
+=== Stage 18: Authorized deployment submission ===
+Job registration successful
+Evaluation ID: 7007379e-53cf-8697-62c5-a70376df7d39
+Job registration successful
+Evaluation ID: f85cd870-c21c-1642-295c-1e46513e15c5
+Job registration successful
+Evaluation ID: c1fb3d4d-a5e6-9275-433f-316e657675dc
+=== Stage 19: Allocation health & application smoke verification ===
+PASS Nomad deployment 7f830290 for resilience-cd-history: successful
+Rendered digest-pinned jobspecs to /home/lenovo/.local/share/resilience-buildbot/artifacts/build-35/deployment/rollback-jobs
+AUTOMATIC ROLLBACK COMPLETED:
+{
+  "status": "ROLLED_BACK",
+  "reason": "Automatic rollback after failed candidate deployment",
+  "failed_release": {
+    "buildnumber": 1035,
+    "revision": "ef1c476ad599a0e665b30db79adcf5673ef9eb72",
+    "backend_digest": "sha256:9ef7d7d51523d4aa758ca3ecbc141265615ccf5f72ed0e24b7163b8d7eced1cc",
+    "frontend_digest": "sha256:26cd6b8c53e35cd845246826213ddd9ed388ba953f704ea7dfaf6fada4ac83f1",
+    "history_digest": "sha256:9ef7d7d51523d4aa758ca3ecbc141265615ccf5f72ed0e24b7163b8d7eced1cc",
+    "failed_at": "2026-12-06T16:49:44.281732Z",
+    "reason": "Health/readiness verification failed after submission"
+  },
+  "restored_build": 35,
+  "restored_revision": "ef1c476ad599a0e665b30db79adcf5673ef9eb72",
+  "backend_digest": "sha256:9ef7d7d51523d4aa758ca3ecbc141265615ccf5f72ed0e24b7163b8d7eced1cc",
+  "frontend_digest": "sha256:26cd6b8c53e35cd845246826213ddd9ed388ba953f704ea7dfaf6fada4ac83f1",
+  "history_digest": "sha256:9ef7d7d51523d4aa758ca3ecbc141265615ccf5f72ed0e24b7163b8d7eced1cc",
+  "rollback_started_at": "2026-12-06T16:49:44.282466Z",
+  "restored_at": "2026-12-06T16:49:59.560355Z",
+  "rollback_duration_ms": 13699.4,
+  "verification": {
+    "ready": true,
+    "backend_allocs": [
+      [
+        "42b524c4",
+        "ef1c476ad599a0e665b30db79adcf5673ef9eb72"
+      ],
+      [
+        "cea80625",
+        "ef1c476ad599a0e665b30db79adcf5673ef9eb72"
+      ]
+    ],
+    "history_count": 1,
+    "frontend_count": 1
+  }
+}
+
+--- STDERR ---
+Traceback (most recent call last):
+  File "<stdin>", line 23, in <module>
+RuntimeError: Nomad deployment for resilience-cd-backend did not complete within 25s
+ERROR: Deployment verification failed (rc=1). Triggering automatic rollback to Last-Known-Good...
